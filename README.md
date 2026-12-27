@@ -15,5 +15,5 @@ To add it to Game Vibes on Omarchy, copy the `checkmate` folder into `~/Games/vi
 
 ## Credits
 
-- A customized version of the Checkmate game that comes with [Omarchy](https://omarchy.org) ([source](https://github.com/basecamp/omarchy)), which is under the MIT license.
-- [three.js](https://threejs.org) 0.180.0, MIT license (`three.min.js`).
+- A customized version of the Checkmate game that comes with [Omarchy](https://omarchy.org) ([source](https://github.com/basecamp/omarchy)), which is under the MIT license. Released under the MIT license (see `LICENSE`).
+- [three.js](https://threejs.org) 0.180.0, MIT license (`three.min.js`, see `THIRD-PARTY-NOTICES`).
